@@ -2,7 +2,7 @@ This is supported inside of the Weaver codebase, but the UI isn't implemented ye
 
 If you'd like to rebind some keys, follow this:
 
-* Find the data directory (on Linux, this is /home/you/.local/share/weaver. On Windows, go to C:\Users\you\AppData\Roaming\weaver)
+* Find the data directory (on Linux, this is `/home/you/.local/share/weaver`. On Windows, go to `C:\Users\you\AppData\Roaming\weaver`)
 * Open the 'sessions.json' file
 * Optionally, you should format it so that it's readable to humans. Skip this if it doesn't apply to you.
 * Next, here's a small explanation of how the keybinds work.
