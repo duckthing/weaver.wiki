@@ -1,4 +1,5 @@
-### [Windows] The window looks blurry
+## Windows
+### The window looks blurry
 
 * Right click the Weaver executable (.exe)
 * Click "Properties" (or "Show More Options" first if you can't see it)
